@@ -160,6 +160,7 @@ a { color: inherit; text-decoration: none; }
 }
 .link-icon svg { width: 1.375rem; height: 1.375rem; }
 .link-icon.ig { background: #fdeaee; color: var(--accent-600); }
+.link-icon.linkedin { background: #e8f2fb; color: #0a66c2; }
 .link-icon.wa { background: #e7f7ee; color: #1a9e4b; }
 
 .link-body { display: flex; flex-direction: column; gap: 0.125rem; min-width: 0; }
